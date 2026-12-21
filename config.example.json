@@ -1,0 +1,20 @@
+{
+  "watch": [
+    {
+      "name": "Contoh Koleksi Robinhood",
+      "chain": "robinhood",
+      "nft": "0x0000000000000000000000000000000000000000",
+      "wallet": "0x0000000000000000000000000000000000000000"
+    },
+    {
+      "name": "Contoh Koleksi Base",
+      "chain": "base",
+      "nft": "0x0000000000000000000000000000000000000000"
+    },
+    {
+      "name": "Contoh Koleksi BSC",
+      "chain": "bsc",
+      "nft": "0x0000000000000000000000000000000000000000"
+    }
+  ]
+}
