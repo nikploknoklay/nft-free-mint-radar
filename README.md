@@ -63,6 +63,18 @@ Contoh output:
 
 Lihat [SECURITY.md](SECURITY.md) untuk ringkasan pagar keamanan.
 
+## Web3 Theme Map
+
+Learn the ecosystem behind the radar — foundations, DeFi, NFTs and creators,
+AI x Crypto / RWA / DePIN / GameFi trends, and security:
+
+- [Web3, Crypto, and NFT Theme Map](docs/web3-theme-map.md) — every theme
+  explained with examples on Robinhood Chain, Base, and BSC, and how it
+  connects to this radar.
+- [Web3 Learning Roadmap](docs/learning-roadmap.md) — a practical
+  stage-by-stage path from blockchain foundations to security, with hands-on
+  exercises using this repo.
+
 ## Lisensi
 
 MIT
